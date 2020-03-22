@@ -1,4 +1,4 @@
-# Detailed explanation of bounding box transformations in convert_bboxdims.py
+#### Detailed explanation of bounding box transformations in convert_bboxdims.py
 ## Scenario 1: crop height > crop width
 <p align="center">
 <a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/convert_bboxdims_sketch1.jpg" align="middle" width="700" ></a></p>   
