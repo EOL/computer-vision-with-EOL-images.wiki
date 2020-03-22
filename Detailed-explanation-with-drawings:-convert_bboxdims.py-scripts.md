@@ -1,7 +1,8 @@
-## Scenario 1  
----
-![convert_bboxdims_sketch1.jpg](https://drive.google.com/uc?export=view&id=1-ZcdmZ9x-pLmBn_H9sqxADDVPz7pZBtJ)
-![convert_bboxdims_sketch1.jpg](relative/path/to/convert_bboxdims_sketch1.jpg?raw=true "Title")
+# Detailed explanation of bounding box transformations in convert_bboxdims.py
+## Scenario 1: crop height > crop width
+<p align="center">
+<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/convert_bboxdims_sketch1.jpg" align="middle" width="700" ></a></p>   
+
 ```
 # Pad by 5% larger crop dimension (height) to add buffer around detected objects
 pad = 0.05 * crop_h0
@@ -44,10 +45,10 @@ elif crop_h0 > crop_w0 and min(crop_h1, crop_w2) > min(im_height, im_width):
 	ymin1 = 0
 ```
 
-## Scenario 2   
----
-![convert_bboxdims_sketch2.jpg](https://drive.google.com/uc?export=view&id=1LKNouHJBD2OpibC-awLDHaYbJFqxw-hN)
-![convert_bboxdims_sketch2.jpg](relative/path/to/convert_bboxdims_sketch2.jpg?raw=true "Title")
+## Scenario 2: crop width > crop height
+<p align="center">
+<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/convert_bboxdims_sketch2.jpg" align="middle" width="700" ></a></p>   
+
 ```
 # Pad by 5% larger crop dimension (width) to add buffer around detected objects
 pad = 0.05 * crop_w0
@@ -90,10 +91,11 @@ elif crop_w0 > crop_h0 and min(crop_h1, crop_w2) > min(im_height, im_width):
 	xmin2 = 0
 ```
 
-## Scenario 3   
----
-![convert_bboxdims_sketch3.jpg](https://drive.google.com/uc?export=view&id=1U_8awgkIhGz2au3zjSKEX1lAmQWcDOSH)
-![convert_bboxdims_sketch3.jpg](relative/path/to/convert_bboxdims_sketch3.jpg?raw=true "Title")
+## Scenario 3: crop height == crop width
+<p align="center">
+<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/convert_bboxdims_sketch3.jpg" align="middle" width="700" ></a></p>   
+
+
 ```
 # Pad by 5% larger crop dimension (either height or width) to add buffer around detected objects
 pad = 0.05 * crop_w0
