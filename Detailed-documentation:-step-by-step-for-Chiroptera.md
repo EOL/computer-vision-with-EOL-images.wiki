@@ -6,7 +6,8 @@ For additional information, see [github.com/aubricot/computer_vision_with_eol_im
 **Model used for final crops**   
 Faster-RCNN
 
-[Steps 1-4b already done by Katie, to run additional images through object detector, Eli only needs to do steps 4c-6]
+[Steps 1-4b already done by Katie, to run additional images through object detector, Eli only needs to do steps 4c-6]   
+
 **Step 1) Get all EOL user cropping data available for Chiroptera**   
 #### Script(s)
 split_eolusercrops.py
