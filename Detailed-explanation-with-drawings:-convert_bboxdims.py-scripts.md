@@ -1,7 +1,7 @@
 #### Detailed explanation of bounding box transformations in convert_bboxdims.py
 ## Scenario 1: crop height > crop width
 <p align="center">
-<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/convert_bboxdims_sketch1.jpg" align="middle" width="700" ></a></p>   
+<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/sketches/convert_bboxdims_sketch1.jpg" align="middle" width="700" ></a></p>   
 
 ```
 # Pad by 5% larger crop dimension (height) to add buffer around detected objects
@@ -47,7 +47,7 @@ elif crop_h0 > crop_w0 and min(crop_h1, crop_w2) > min(im_height, im_width):
 
 ## Scenario 2: crop width > crop height
 <p align="center">
-<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/convert_bboxdims_sketch2.jpg" align="middle" width="700" ></a></p>   
+<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/sketches/convert_bboxdims_sketch2.jpg" align="middle" width="700" ></a></p>   
 
 ```
 # Pad by 5% larger crop dimension (width) to add buffer around detected objects
@@ -93,7 +93,7 @@ elif crop_w0 > crop_h0 and min(crop_h1, crop_w2) > min(im_height, im_width):
 
 ## Scenario 3: crop height == crop width
 <p align="center">
-<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/convert_bboxdims_sketch3.jpg" align="middle" width="700" ></a></p>   
+<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/sketches/convert_bboxdims_sketch3.jpg" align="middle" width="700" ></a></p>   
 
 
 ```
