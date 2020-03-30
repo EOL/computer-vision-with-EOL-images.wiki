@@ -1,1 +1,17 @@
-Welcome to the computer_vision_with_eol_images wiki!
+# Welcome to the Computer Vision with EOL Images Wiki!
+
+#### Looking for more detail on how to get cropping coordinates for birds (Aves)?
+Step-by-step instructions for running Aves object detection pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Aves)   
+
+#### Looking for more detail on how to get cropping coordinates for bats (Chiroptera) and/or butterflies and moths (Lepidoptera)?
+Step-by-step instructions for running Chiroptera/Lepidoptera object detection pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Chiroptera)
+
+#### Looking for more explanation about transforming object detection bounding boxes to square, centered and padded cropping coordinates?
+An explanation of coordinate transformations in convert_bboxdims.py files with illustrations is found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-explanation-with-drawings:-convert_bboxdims.py-scripts)
+
+
+<p align="center">
+<a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/images/5818673.jpg" align="middle" width="400" ></a></p>   
+
+<p align="center">
+<sub><sup>Image is hosted on Encyclopedia of Life (EOL) and licensed under Creative Commons ( http://www.biolib.cz/IMG/GAL/71968.jpg).</sup></sub>
