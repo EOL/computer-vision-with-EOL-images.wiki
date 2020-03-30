@@ -14,4 +14,4 @@ An explanation of coordinate transformations in convert_bboxdims.py files with i
 <a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/images/5818673.jpg" align="middle" width="400" ></a></p>   
 
 <p align="center">
-<sub><sup>Image is hosted on Encyclopedia of Life (EOL) and licensed under Creative Commons ( http://www.biolib.cz/IMG/GAL/71968.jpg).</sup></sub>
+<sub><sup>Image is hosted on Encyclopedia of Life (EOL) and licensed under Creative Commons ( http://www.biolib.cz/IMG/GAL/71968.jpg, CC BY-NC-SA 4.0 license https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode).</sup></sub>
