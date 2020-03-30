@@ -1,4 +1,4 @@
-# Welcome to the Computer Vision with EOL Images Wiki   
+### Welcome to the Computer Vision with EOL Images Wiki   
 
 #### Looking for more detail on how to get cropping coordinates for birds (Aves)?
 Step-by-step instructions for running Aves object detection pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Aves)   
