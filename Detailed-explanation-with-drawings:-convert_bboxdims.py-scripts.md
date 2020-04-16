@@ -13,7 +13,7 @@ if crop_h0 > crop_w0 and crop_h1 <= min(im_height, im_width):
 	ymin1 = ymin0 - pad      		
 		# X and Y dims not OOB (out of bounds)
 		if xmax2 <= im_width and ymax1 <= im_height:
-                		xmin2 = xmin1 - 0.5*(crop_h0 - crop_w0) - pad
+                	xmin2 = xmin1 - 0.5*(crop_h0 - crop_w0) - pad
 		# X dims OOB (+), shift cropping box left
 		elif xmax2 > im_width and ymax1 <= im_height:
 			xmin2 =  xmin1 - (xmax1 - im_width) - pad
@@ -59,7 +59,7 @@ if crop_w0 > crop_h0 and crop_w1 <= min(im_height, im_width):
 	xmin1 = xmin0 - pad       		
 		# X and Y dims not OOB (out of bounds)
 		if ymax2 <= im_height and xmax1 <= im_width:
-                		ymin2 = ymin1 - 0.5*(crop_w0 - crop_h0) - pad
+                	ymin2 = ymin1 - 0.5*(crop_w0 - crop_h0) - pad
 		# Y dims OOB (+), shift cropping box down
 		elif ymax2 > im_height and xmax1 <= im_width:
 			ymin2 =  ymin1 - (ymax1 - im_height) - pad
@@ -104,7 +104,7 @@ if crop_w0 == crop_h0 and crop_w1 <= min(im_height, im_width):
 	xmin1 = xmin0 - pad       		
 		# X and Y dims not OOB (out of bounds)
 		if ymax1 <= im_height and xmax1 <= im_width:
-                		ymin1 = ymin1 - pad
+                	ymin1 = ymin1 - pad
 		# Y dims OOB (+), shift cropping box down
 		elif ymax1 > im_height and xmax1 <= im_width:
 			ymin1 =  ymin1 - (ymax1 - im_height) - pad 
