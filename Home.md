@@ -6,6 +6,9 @@ Step-by-step instructions for running Aves object detection pipelines including 
 #### Looking for more detail on how to get cropping coordinates for bats (Chiroptera) and/or butterflies and moths (Lepidoptera)?
 Step-by-step instructions for running Chiroptera/Lepidoptera object detection pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Chiroptera)
 
+#### Looking for more detail on how to get cropping coordinates for snakes & lizards (Squamata), beetles (Coleoptera), frogs & toads (Anura) and/or carnivores (Carnivora)?
+Step-by-step instructions for running multitaxa object detection pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Multitaxa)
+
 #### Looking for more explanation about transforming object detection bounding boxes to square, centered and padded cropping coordinates?
 An explanation of coordinate transformations in convert_bboxdims.py files with illustrations is found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-explanation-with-drawings:-convert_bboxdims.py-scripts)
 
