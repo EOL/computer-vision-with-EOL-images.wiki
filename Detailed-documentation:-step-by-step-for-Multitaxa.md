@@ -1,6 +1,6 @@
 ### Object detection for image cropping: Detailed documentation for Eli 
 **Multitaxa**   
-For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images).   
+For additional information, see [github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping).   
 22 April 2020
 
 **Model used for final crops**   
