@@ -74,7 +74,7 @@ multitaxa_crops_test_notaug_fin_foreli.tsv
 #### Detailed steps
 Test and train datasets for each taxon (consisting of images and cropping dimensions) exported from multitaxa_split_train_test.ipynb are pre-processed and transformed to formatting standards for use with YOLO via Darkflow and SSD and Faster-RCNN object detection models implemented in Tensorflow. All train and test images are also downloaded to Google Drive for future use training and testing. Train images are pooled for all taxon and saved in one folder (‘train/images/’). Test images are saved in folders for each taxon (ex: ‘train/test_images_squamata/’) and in a pooled folder (‘train/test_images/’) for testing model performance on all taxa simultaneously. Before reformatting to object detection model standards, training data is augmented using the imgaug library. Image augmentation is used to increase training data sample size and diversity to reduce overfitting when training object detection models. Both images and cropping coordinates are augmented.   
 
-**Note: Train Image sections need to be run once for each taxon. Change taxon names where you see '# TO DO' (ie. find -> "squamata" and replace it with "coleoptera").**    
+**Note: Train Image sections need to be run once for each taxon. Change taxon names where you see 'TO DO' (ie. find -> "squamata" and replace it with "coleoptera").**    
 
 The Test Images section has individual blocks for each taxon and you do not need to change names. The final train dataset ( is pooled for all taxa after augmenting and consists of augmented and unaugmented images and cropping coordinates. The final test dataset is pooled for all taxa and contains only un-augmented images and cropping coordinates.
 
