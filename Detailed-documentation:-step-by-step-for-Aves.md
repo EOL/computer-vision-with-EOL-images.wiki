@@ -1,6 +1,6 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files
 **Aves**   
-For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images).
+For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images).   
 18 Mar 2020
 
 **Model used for final crops**   
