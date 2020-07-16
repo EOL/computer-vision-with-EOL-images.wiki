@@ -1,5 +1,6 @@
-### Welcome to the Computer Vision with EOL Images Wiki   
+## Welcome to the Computer Vision with EOL Images Wiki   
 
+### Object detection for image cropping
 #### Looking for more detail on how to get cropping coordinates for birds (Aves)?
 Step-by-step instructions for running Aves object detection pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Aves)   
 
@@ -12,6 +13,9 @@ Step-by-step instructions for running multitaxa object detection pipelines inclu
 #### Looking for more explanation about transforming object detection bounding boxes to square, centered and padded cropping coordinates?
 An explanation of coordinate transformations in convert_bboxdims.py files with illustrations is found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-explanation-with-drawings:-convert_bboxdims.py-scripts)
 
+### Classification for image tagging
+#### Looking for more detail on how to get image tags for flowers (Angiospermae)?
+Step-by-step instructions for running flower image classification pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Flowers) 
 
 <p align="center">
 <a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/images/5818673.jpg" align="middle" width="400" ></a></p>   
