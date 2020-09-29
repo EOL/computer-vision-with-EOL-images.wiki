@@ -26,7 +26,7 @@ Training data
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-null.zip   
 &nbsp;&nbsp;&nbsp;|-sorted_train_data_counts_bef_even_classes.tsv   
 
-### Detailed steps
+#### Detailed steps
 Download images from EOL Angiosperm "max 30 images per family" image bundle to Google Drive. Manually sort images into flower, fruit, null (no flowers or fruits), and other (images to be excluded that don't fit cleanly into other categories) folders. Then, return to notebook to inspect the number of images per folder and training class. The number of training images per class should be even, so the folder with the fewest images (fruit) is used as is. Other folders (flower, null) are archived and zipped before trimming the number of images contained to be even across all training folders.
 
 **Step 2) Build & train classification models** 
