@@ -84,11 +84,13 @@ Saved Models
 https://editors.eol.org/other_files/bundle_images/files/images_for_Angiosperms_20K_breakdown_000031.txt
 
 #### Output file(s)   
-angiosperm_tags_flowfru_20k_a.tsv   
-angiosperm_tags_flowfru_20k_b.tsv   
-angiosperm_tags_flowfru_20k_c.tsv   
-angiosperm_tags_flowfru_20k_d.tsv   
-angiosperm_tags_flowfru_20k_finaltags.tsv   
+&nbsp;|-flower_fruit      
+&nbsp;&nbsp;&nbsp;|-results   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-angiosperm_tags_flowfru_20k_a.tsv   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-angiosperm_tags_flowfru_20k_b.tsv   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-angiosperm_tags_flowfru_20k_c.tsv   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-angiosperm_tags_flowfru_20k_d.tsv   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-angiosperm_tags_flowfru_20k_finaltags.tsv   
 
 #### Detailed steps
 Run images through classification models selected in Step 2. Then post-process results using confidence values chosen in Step 3. Display final classification tags on images and verify that they are as expected (or further fine-tune confidence thresholds).
