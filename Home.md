@@ -17,6 +17,9 @@ An explanation of coordinate transformations in convert_bboxdims.py files with i
 #### Looking for more detail on how to get image tags for flowers (Angiospermae)?
 Step-by-step instructions for running flower image classification pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Flowers) 
 
+#### Looking for more detail on how to get image tags for flowers/fruits (Angiospermae)?
+Step-by-step instructions for running flower/fruit image classification pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Flowers-and-Fruits)
+
 <p align="center">
 <a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/images/5818673.jpg" align="middle" width="400" ></a></p>   
 
