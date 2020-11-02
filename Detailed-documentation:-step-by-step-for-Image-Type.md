@@ -1,5 +1,5 @@
 ### Classification for image tagging: step-by-step documentation with input and output files
-**Flowers/Fruits**   
+**Image Type**   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images). Eli To Do starts at Step 5.  
 2 Nov 2020
 
