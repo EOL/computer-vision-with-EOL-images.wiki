@@ -23,6 +23,10 @@ Step-by-step instructions for running flower/fruit image classification pipeline
 #### Looking for more detail on how to get tags for image type (map, herbarium sheet, phylogeny, illustration, none)?
 Step-by-step instructions for running image type classification pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Image-Type)
 
+#### Looking for more detail on how to get tags for image quality (bad or good)?
+Step-by-step instructions for running image rating classification pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Rating)
+
+
 <p align="center">
 <a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/images/5818673.jpg" align="middle" width="400" ></a></p>   
 
