@@ -24,7 +24,7 @@ Step-by-step instructions for running flower/fruit image classification pipeline
 Step-by-step instructions for running image type classification pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Image-Type)
 
 #### Looking for more detail on how to get tags for image quality (bad or good)?
-Step-by-step instructions for running image rating classification pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Rating)
+Step-by-step instructions for running image rating classification pipelines including input/output files are found [here](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Ratings)
 
 
 <p align="center">
