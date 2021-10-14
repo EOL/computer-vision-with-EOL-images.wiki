@@ -19,6 +19,13 @@ def make_square_crops(df):
         ymin0 = df.ymin[i]
         xmax0 = df.xmax[i]
         ymax0 = df.ymax[i]
+
+        # Conditions determine how rectangle bounding boxes are made square
+        cond1 = crop_h0 > crop_w0 # crop height > width
+        cond2 = crop_h0 < crop_w0 # crop width > height
+        cond3 = crop_h0 == crop_w0 # crop height = width (already square)
+        
+        [continued in code blocks below for each condition]
 ```
 
 ## Condition 1: crop height > crop width
