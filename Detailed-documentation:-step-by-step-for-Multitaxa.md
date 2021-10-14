@@ -1,6 +1,6 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files   
 **Multitaxa**   
-For additional information, see [github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping).   
+For additional information, see [github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping)   
 14 October 2021
 
 **Model used for final crops**   
@@ -72,45 +72,13 @@ hhttps://editors.eol.org/other_files/bundle_images/files/images_for_Squamata_20K
 https://editors.eol.org/other_files/bundle_images/files/images_for_Coleoptera_20K_breakdown_download_000001.txt
 https://editors.eol.org/other_files/bundle_images/files/images_for_Anura_20K_breakdown_download_000001.txt
 https://editors.eol.org/other_files/bundle_images/files/images_for_Carnivora_20K_breakdown_download_000001.txt
-
 #### Output file(s)
-N
-**Step 5) Convert bounding boxes to square, centered image cropping coordinates** 
-#### Script(s)
-multitaxa_convert_bboxdims.py
-#### Input file(s)
-squamata_det_crops_20000.tsv
-images_for_Squamata_20K_breakdown_000001.txt
-coleoptera_det_crops_20000.tsv
-images_for_Coleoptera_20K_breakdown_000001.txt
-anura_det_crops_20000.tsv
-images_for_Anura_20K_breakdown_000001.txt
-carnivora_det_crops_20000.tsv
-images_for_Carnivora_20K_breakdown_000001.txt
-#### Output file(s)
-squamata_crops_rcnn_i_20000img.tsv
-squamata_crops_rcnn_i_20000img_display_test.tsv
-coleoptera_crops_rcnn_i_20000img.tsv
-coleoptera_crops_rcnn_i_20000img_display_test.tsv
-anura_crops_rcnn_i_20000img.tsv
-anura_crops_rcnn_i_20000img_display_test.tsv
-carnivora_crops_rcnn_i_20000img.tsv
-carnivora_crops_rcnn_i_20000img_display_test.tsv
+Multitaxa_cropcoords_tf2_rcnn_a.tsv
+Multitaxa_cropcoords_tf2_rcnn_b.tsv
+Multitaxa_cropcoords_tf2_rcnn_c.tsv
+Multitaxa_cropcoords_tf2_rcnn_d.tsv
+Multitaxa_cropcoords_tf2_rcnn_concat.tsv
+Multitaxa_cropcoords_tf2_rcnn_concat_displaytest.tsv
+Multitaxa_cropcoords_tf2_rcnn_concat_20k_final.tsv
 #### Detailed steps
-For bounding box coordinates exported from Step 4c (ex: squamata_det_crops_20000.tsv), use multitaxa_convert_bboxdims.py to remove out of bounds values, convert dimensions to square, and re-format results to EOL crop coordinate formatting standards separately for each taxon. Search for ‘TO DO’ and update taxon/file names based on which taxa you are using. Lines 54-65 match image_urls to other EOL image identifiers (dataObjectVersionIDs and identifier) using EOL breakdown files (ex: images_for_Squamata_20K_breakdown_000001.txt). Export square, padded cropping dimensions to display test file (ex: squamata_crops_rcnn_i_20000img_display_test.tsv) for use in Step 6 below.   
-Final crop dimensions are formatted to EOL cropping standards. In lines 299-308, only true detection values are filtered for export (for example: If running on Squamata batch images, only detections for the taxon "Squamata" are included). Square, padded cropping dimensions are exported (ex: squamata_crops_rcnn_i_20000img.tsv).
-
-Note: If you exported a large image dataset in batches (ex: squamata_det_crops_20000_a.tsv, squamata_det_crops_20000_b.tsv, etc.), you must first combine them using merge_tsvs.py, then proceed with “Detailed steps” above.
-
-**Step 6) Display converted cropping coordinates on images**
-#### Script(s)
-coordinates_display_test.ipynb
-#### Input file(s)
-squamata_crops_rcnn_i_20000img_display_test.tsv
-coleoptera_crops_rcnn_i_20000img_display_test.tsv
-anura_crops_rcnn_i_20000img_display_test.tsv
-carnivora_crops_rcnn_i_20000img_display_test.tsv
-#### Output file(s)
-none
-#### Detailed steps
-Upload display test file to Google Drive (ex: squamata_crops_rcnn_i_20000img_display_test.tsv). Open coordinates_display_test.ipynb and include the path to the display test file. Then display square, padded crop coordinates from Step 5 on images in Google Colab and verify that the transformations in multitaxa_convert_bboxdims.py are appropriate (or to fine tune accordingly and return to Step 5, ex: adjust padding amount). 
+Run EOL 20k bundle images through trained object detector in 4 batches to get detection boxes (ex: Multitaxa_cropcoords_tf2_rcnn_a.tsv). Then, post-process detection results to combine batches to one file (ex: Multitaxa_cropcoords_tf2_rcnn_concat.tsv), convert individual boxes to one "superbox" per image, remove out of bounds values, convert dimensions to square, and re-format results to EOL crop coordinate formatting standards (ex: Multitaxa_cropcoords_tf2_rcnn_concat_20k_final.tsv). Export square, padded cropping dimensions to display test file (ex: Multitaxa_crops_rcnn_1000img_display_test.tsv). Finally, display square, padded crop coordinates on images and verify that the transformations in "Post-process detection results" are appropriate (or to fine tune accordingly, ex: adjust percent_pad). 
