@@ -1,12 +1,12 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files   
 **Chiroptera and/or Lepidoptera**    
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping)   
-5 Oct 2021
+14 Oct 2021
 
 **Model used for final crops**   
 Faster-RCNN
 
-[Steps 1-2 already done by Katie, to run additional images through trained object detector, Eli only needs to do step 3]   
+[Only do Steps 1-2 if training new object detector. To run images through pre-trained EOL object detector, proceed to step 3.]   
 
 **Step 1) Pre-process train and test datasets**   
 #### Script(s)
@@ -37,7 +37,6 @@ chiroptera_train_tf2_ssd_rcnn.ipynb
 #### Input file(s)
 Chiroptera_crops_test_notaug_oob_rem_fin.csv
 Chiroptera_crops_train_aug_oob_rem_fin.csv
-https://editors.eol.org/other_files/bundle_images/files/images_for_Chiroptera_20K_breakdown_download_000001.txt
 #### Output file(s)
 tf.record (in images/ and test_images/)
 pipeline.config
@@ -46,7 +45,7 @@ frozen_inference_graph.pb
 #### Detailed steps
 In "Model preparation (only run once)," pre-trained models are downloaded and files needed for training the model are made (Chiroptera crop data input files are converted to tf.record annotation files; a label map for 'Chiroptera,' and model config files are modified). In “Train the model,” Faster-RCNN model is trained until loss<1, for up to 30 hours (Faster-RCNN was trained for 200,000 steps).
 
-[Eli to-do: to run additional images through object detector, follow steps below]
+[To-do: to run images through pre-trained EOL object detector, follow steps below]
 **Step 3) Generate square cropping coordinates around bats in EOL images**.  
 #### Script(s)
 chiroptera_generate_crops_tf2.ipynb  
