@@ -54,10 +54,10 @@ multitaxa_train_tf2_rcnns.ipynb
 Multitaxa_crops_train_aug_oob_rem_fin.csv
 Multitaxa_crops_test_notaug_oob_rem_fin.csv
 #### Output file(s)
-tf.record (in images/ and test_images/)
-pipeline.config
-labelmap.pbtxt
-frozen_inference_graph.pb
+tf.record (in images/ and test_images/).  
+pipeline.config  
+labelmap.pbtxt  
+frozen_inference_graph.pb  
 #### Detailed steps
 In "Model preparation (only run once)," pre-trained models are downloaded and files needed for training the model are made (Multitaxa crop data input files are converted to tf.record annotation files; a label map for Multitaxa classes and model config files are modified). In “Train the model,” Faster-RCNN models are trained until loss<1, for up to 30 hours (Faster-RCNN Inception v2 was trained for 200,000 steps). 
 
@@ -66,8 +66,8 @@ In "Model preparation (only run once)," pre-trained models are downloaded and fi
 #### Script(s)
 chiroptera_generate_crops_tf2.ipynb  
 #### Input file(s)
-frozen_inference_graph.pb  
-labelmap.pbtxt
+frozen_inference_graph.pb   
+labelmap.pbtxt.  
 hhttps://editors.eol.org/other_files/bundle_images/files/images_for_Squamata_20K_breakdown_download_000001.txt
 https://editors.eol.org/other_files/bundle_images/files/images_for_Coleoptera_20K_breakdown_download_000001.txt
 https://editors.eol.org/other_files/bundle_images/files/images_for_Anura_20K_breakdown_download_000001.txt
