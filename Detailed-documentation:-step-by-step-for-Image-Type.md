@@ -1,11 +1,13 @@
 ### Classification for image tagging: step-by-step documentation with input and output files
 **Image Type**   
-For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images). Eli To Do starts at Step 5.  
-2 Nov 2020
+For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images).  
+31 October 2021
 
 **Model used for final tags**   
 MobileNet SSD v2 attempt 13
  
+[Only do Steps 1-4 if training new image classifier. To run images through pre-trained EOL image classifier, proceed to step 5.]
+
 **Step 1) Pre-process training data in Google Drive** 
  
 #### Script(s)
@@ -17,7 +19,6 @@ https://editors.eol.org/other_files/bundle_images/classifier/Phylogeny_images.tx
 https://editors.eol.org/other_files/bundle_images/classifier/herbarium_sheets_download.txt   
 https://editors.eol.org/other_files/bundle_images/classifier/herbarium_sheets_download.txt   
 https://editors.eol.org/other_files/bundle_images/classifier/Zoological_illustrations_download.txt   
-/content/drive/'My Drive'/summer20/classification/flower_fruit/backup_img_befevenclassnum/null.zip   
 https://editors.eol.org/other_files/bundle_images/files/images_for_Aves_20K_breakdown_download_000001.txt   
 https://editors.eol.org/other_files/bundle_images/files/images_for_Chiroptera_20K_breakdown_download_000001.txt   
 https://editors.eol.org/other_files/bundle_images/files/images_for_Lepidoptera_20K_breakdown_download_000001.txt   
@@ -25,19 +26,28 @@ https://editors.eol.org/other_files/bundle_images/files/images_for_Squamata_20K_
 https://editors.eol.org/other_files/bundle_images/files/images_for_Coleoptera_20K_breakdown_download_000001.txt   
 https://editors.eol.org/other_files/bundle_images/files/images_for_Anura_20K_breakdown_download_000001.txt   
 https://editors.eol.org/other_files/bundle_images/files/images_for_Carnivora_20K_breakdown_download_000001.txt   
+null.zip   
 
 #### Output file(s)
+illustrations_download.txt
 Training data   
 &nbsp;|-image_type     
 &nbsp;&nbsp;&nbsp;|-images   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-maps  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-map  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-phylo   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-herb   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-illus   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-null   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-null  
 
 #### Detailed steps
-Download images from EOL, Wikimedia Commons, and Flickr BHL image bundles to Google Drive to respected image folders for image type classes. Then, go to Google Drive and visually inspect images in each folder to determine and apply exclusion criteria for consistent classes with representative images. Next, build a null image class from previously generated EOL botanical and zoological image bundles. The number of training images per class should be even. Only 600 images of phylogenies were found, so the folder is expanded using image augmentation, because all other classes had >2,000 images. This increases training dataset size. After expanding phylogeny images, excess images from training class folders with >3,000 images are deleted so that training dataset sizes are relatively even per class.
+_Download train and test images for each class_
+Download images from EOL, Wikimedia Commons, and Flickr BHL image bundles to Google Drive to respected image folders for image type classes. Then, go to Google Drive and visually inspect images in each folder to determine and apply exclusion criteria for consistent classes with representative images. Next, build a null image class from previously generated EOL botanical and zoological image bundles. 
+
+_Manually apply exclusion criteria in Google Drive_
+Then, go to Google Drive and manually curate image classes by applying consistent exclusion criteria. 
+
+_Standardize training dataset class sizes_
+Next, standardize the number of images per class. Only 600 images of phylogenies were found and all other classes had >2,000 images. Phylogeny image dataset size is increased using image augmentation. This increases training dataset size. After expanding phylogeny images, excess images from training class folders with >3,000 images are deleted so that training dataset sizes are even between classes.
 
 **Step 2) Build & train classification models** 
 
@@ -48,7 +58,7 @@ image_type_train.ipynb
 Training data   
 &nbsp;|-image_type     
 &nbsp;&nbsp;&nbsp;|-images   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-maps  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-map  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-phylo   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-herb   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-illus   
@@ -60,7 +70,7 @@ Training data
 &nbsp;&nbsp;&nbsp;|-train_graphs   
 
 #### Detailed steps
-After preparing the training dataset in Google Drive in Step 1, build and train classification models using [image_type_train.ipynb](https://github.com/aubricot/computer_vision_with_eol_images/blob/master/classification_for_image_tagging/image_type/image_type_train.ipynb). Form fields and dropdown menus within the notebook walk you through model selection, adjusting hyperparameters, training, and the display of trained models. After training is finished, choose the N-best models (MobileNet attempts 13 and 14; Inception attemps 11 and 15) based on accuracy values and optimal learning (minimizing over/underfit) by inspecting train_graphs for each training session. Keep trying new training attempts with adjusted hyperparameters until desired results are achieved.
+After preparing the training dataset in Google Drive in Step 1, build and train classification models using [image_type_train.ipynb](https://github.com/aubricot/computer_vision_with_eol_images/blob/master/classification_for_image_tagging/image_type/image_type_train.ipynb). Form fields and dropdown menus within the notebook walk you through model selection, adjusting hyperparameters, training, and the display of trained models. After training is finished, choose the N-best models (MobileNet attempts 13 and 14; Inception attempts 11 and 15) based on accuracy values and optimal learning (minimizing over/underfit) by inspecting train_graphs for each training session. Keep trying new training attempts with adjusted hyperparameters until desired results are achieved.
 
 **Step 3) Determine model prediction confidence thresholds to use for classification** 
 
@@ -73,7 +83,7 @@ Saved models
 &nbsp;&nbsp;&nbsp;|-saved_models    
 Test images   
 &nbsp;&nbsp;&nbsp;|-images   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-maps  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-map  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-phylo   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-herb   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-illus   
@@ -81,7 +91,7 @@ Test images
 
 #### Output file(s)
 &nbsp;|-image_type     
-&nbsp;&nbsp;&nbsp;|-det_conf_threshold   
+&nbsp;&nbsp;&nbsp;|-inspect_results   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-figs   
 
 #### Detailed steps
@@ -109,14 +119,14 @@ Test images
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-illuscartoonifcation_values.csv   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-nullcartoonifcation_values.csv   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-herb_cartoonization_hists.png   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-maps_cartoonization_hists.png   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-map_cartoonization_hists.png   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-illus_cartoonization_hists.png   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-null_cartoonization_hists.png   
 
 #### Detailed steps
 Cartoonify 500 images from each class, then compare change in color values. If change is above a certain threshold, then image is likely a photograph. If change below a certain threshold, image is likely a cartoon/non-photograph. Manhattan norm per pixel was determined to be the best indicator of photograph (>2) or not (<2).
 
---- **START HERE: ELI TO DO** ---
+[To-do: to run images through pre-trained EOL image classifier, follow steps below] 
 
 **Step 5) Classify images as photographic or not, then classify into image types, post-process results, and display outcomes** 
 
