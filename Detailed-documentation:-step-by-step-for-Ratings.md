@@ -1,10 +1,12 @@
 ### Classification for image tagging: step-by-step documentation with input and output files
 **Image Quality Ratings**   
-For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images). Eli To Do starts at Step 4.  
-27 Jan 2021
+For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images).   
+31 October 2021
 
 **Model used for final tags**   
 MobileNet SSD v2 attempt 18
+
+[Only do Steps 1-3 if training new image classifier. To run images through pre-trained EOL image classifier, proceed to step 4.]
  
 **Step 1) Pre-process training data in Google Drive** 
  
@@ -77,7 +79,7 @@ Test images
 #### Detailed steps
 Review false and positive detections by class for all N-best attempts/models chosen in Step 2. Select trained model and prediction confidence threshold values to use for classifying quality ratings for EOL images. Threshold values should be chosen that maximize coverage and minimize error. Classification error was low for "bad" image predictions, but high for "good" image predictions. This matches our observation that users were more conflicted on what makes a good image than a bad one, so it's logical that the model would reproduce this behavior. As a result, MobileNet SSDv2 training attempt 18 (output=bad, confidence>1.5) was selected to generate tags for "bad" images which will be pushed to the back of galleries to help in quality sorting.  
 
---- **START HERE: ELI TO DO** ---
+[To-do: to run images through pre-trained EOL image classifier, follow steps below] 
 
 **Step 4) Classify images, post-process results, and display outcomes** 
 
