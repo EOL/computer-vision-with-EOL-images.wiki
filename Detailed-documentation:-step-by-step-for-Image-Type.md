@@ -91,7 +91,7 @@ Test images
 
 #### Output file(s)
 &nbsp;|-image_type     
-&nbsp;&nbsp;&nbsp;|-inspect_results   
+&nbsp;&nbsp;&nbsp;|-inspect_resul   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-figs   
 
 #### Detailed steps
