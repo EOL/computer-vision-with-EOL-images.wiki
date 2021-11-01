@@ -1,7 +1,7 @@
 ### Classification for image tagging: step-by-step documentation with input and output files
 **Flowers/Fruits**   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images). Eli To Do starts at Step 4.  
-29 Sep 2020
+29 Sep 2020-Update as of 31 Oct 2021--Flower classification pipelines are no longer being updated. As a result, this script is left in its state from 20 Sep 2020. Functions may become deprecated or lose functionality.--
 
 **Model used for final tags**   
 MobileNet SSD v2 attempts 7 and 11
