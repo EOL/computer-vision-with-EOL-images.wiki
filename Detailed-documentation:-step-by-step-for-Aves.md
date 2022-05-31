@@ -1,12 +1,14 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files
-**Aves**   
+# Aves   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping).   
 31 May 2022
 
 **Model used for final crops**   
 Faster-RCNN
 
-[Pre-trained models are used, so no pre-processing (Step 1) or training (Step 2) steps are needed].  
+**Pre-trained models are used, so no pre-processing (Step 1) or training (Step 2) steps are needed.**  
+--<>--<>--<>--<>--<>--<>--<>--<>--<>--<>--<>--<>--     
+
 **Step 3) Generate square cropping coordinates around birds in EOL images**   
 #### Script(s)
 aves_generate_crops_tf2.ipynb
