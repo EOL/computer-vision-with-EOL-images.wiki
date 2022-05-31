@@ -1,7 +1,7 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files
 **Aves**   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping).   
-8 Jul 2021
+31 May 2022
 
 **Model used for final crops**   
 Faster-RCNN
@@ -23,9 +23,7 @@ aves_cropcoords_tf2_ssd_concat_displaytest.tsv
 aves_cropcoords_tf2_ssd_20k_final.tsv
 ### Detailed steps
 *Step 3a) Generate square cropping coordinates around birds in EOL images*   
-Open aves_generate_crops_tf2.ipynb. Run “Installs & Imports” to prepare the Tensorflow 2 Object Detection API. Under “Generate cropping coordinates for images” > "Prepare object detection functions and settings," choose to use SSD or Faster-RCNN for object detection using the dropdown form field. Next, test the model build by running inference on 3 images from URL. Finally, run both cells under "Generate crops: Run inference on EOL images & save results for cropping" to generate cropping output files a-d.  
-
-*Note: Since a pre-trained model is used, no configuration files need to be modified or uploaded for custom model training. This means mounting to Google Drive is only necessary if you want to save output cropping files, but for test runs without output files, the entire notebook can be run in Colab without mounting. 
+Open aves_generate_crops_tf2.ipynb. Run “Installs & Imports” to prepare the Tensorflow 2 Object Detection API. Use the dropdown menu to choose to run as a demo in Colab runtime or save results in your Google Drive. Under “Generate cropping coordinates for images” > "Prepare object detection functions and settings," choose to use SSD or Faster-RCNN for object detection using the dropdown form field. Next, test the model build by running inference on 3 images from URL. Finally, run both cells under "Generate crops: Run inference on EOL images & save results for cropping" to generate cropping output files a-d.  
 
 *Step 3b) Convert bounding boxes to square, centered image cropping coordinates and pad by 2.5%*
 Move on to "Post-process detection results," to modify bounding box coordinates exported from Step 3a (ex: aves_cropcoords_tf2_ssd_d.tsv). Next, concatenate batch files ("Merge batch output files A-D", aves_cropcoords_tf2_ssd_concat.tsv) and combine all boxes per image to a superbox ("Combine individual detection boxes into one 'superbox' per image"). While making the superboxes, out of bounds values are removed, dimensions are made square, and crops are padded by 2.5% image size. Finally, results are formatted to EOL crop coordinate formatting standards. Export square, padded cropping dimensions to display test file (ex: aves_cropcoords_tf2_ssd_concat_displaytest.tsv) for use in Step 3 below. Final crop dimensions are formatted to EOL cropping standards and exported (ex: aves_cropcoords_tf2_ssd_20k_final.tsv).
