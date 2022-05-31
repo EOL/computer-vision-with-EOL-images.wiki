@@ -1,14 +1,15 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files   
-**Multitaxa**   
+# Multitaxa   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping)   
-14 October 2021
+31 May 2022
 
 **Model used for final crops**   
 Faster-RCNN Inception v2
 
-[Only do Steps 1-2 if training new object detector. To run images through pre-trained EOL object detector, proceed to step 3.]   
+**Only do [Steps 1-2](Step-1\)-Pre-process-train-and-test-datasets) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 3](Step-3\)-Generate-square-cropping-coordinates-around-animals-in-EOL-images).**   
 
-**Step 1) Pre-process train and test datasets**   
+---
+#### Step 1) Pre-process train and test datasets   
 #### Script(s)
 multitaxa_preprocessing.ipynb
 #### Input file(s)
@@ -46,8 +47,9 @@ Test and train datasets are pre-processed and transformed to formatting standard
 
 *Inspect pre-processed crops on images*  
 Visualize and evaluate bounding box transformations in steps 1b and 1c. If needed, adjust "iaa.Sequential" augmentation parameters and/or "remove_oob" transformations above and re-visualize until desired results are achieved. 
-  
-**Step 2) Train object detectors**
+
+---  
+#### Step 2) Train object detectors
 #### Script(s)
 multitaxa_train_tf2_rcnns.ipynb
 #### Input file(s)
@@ -59,10 +61,16 @@ pipeline.config
 labelmap.pbtxt  
 frozen_inference_graph.pb  
 #### Detailed steps
-In "Model preparation (only run once)," pre-trained models are downloaded and files needed for training the model are made (Multitaxa crop data input files are converted to tf.record annotation files; a label map for Multitaxa classes and model config files are modified). In “Train the model,” Faster-RCNN models are trained until loss<1, for up to 30 hours (Faster-RCNN Inception v2 was trained for 200,000 steps). 
+*Model preparation (only run once)*   
+Pre-trained models are downloaded and files needed for training the model are made (Multitaxa crop data input files are converted to tf.record annotation files; a label map for Multitaxa classes and model config files are modified). 
 
-[To-do: to run images through pre-trained EOL object detector, follow steps below] 
-***Step 3) Generate square cropping coordinates around bats in EOL images**.  
+*Train the model*   
+Faster-RCNN models are trained until loss<1, for up to 30 hours (Faster-RCNN Inception v2 was trained for 200,000 steps). 
+
+---
+**To run images through pre-trained EOL object detector, follow steps below**   
+--<>--<>--<>--<>--<>--<>--<>--<>--<>--<>--<>--<>--<>---
+#### Step 3) Generate square cropping coordinates around animals in EOL images 
 #### Script(s)
 chiroptera_generate_crops_tf2.ipynb  
 #### Input file(s)
