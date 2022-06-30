@@ -10,6 +10,9 @@ Looking for more detail on our image processing pipelines? See step-by-step inst
 
 * [More detail about transforming object detection bounding boxes to square, centered and padded cropping coordinates during post-processing (with illustrations)](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-explanation-with-drawings:-convert_bboxdims.py-scripts)
 
+### Object detection for image tagging
+* [Flower/Fruit, Human Present, Plant-Pollinator, and/or Insect Life stages](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Object-Detection-for-Tagging)
+
 ### Classification for image tagging
 * [Flowers (Angiospermae)](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Flowers) 
 
