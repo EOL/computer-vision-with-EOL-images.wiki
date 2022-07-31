@@ -6,7 +6,7 @@ For additional information, see [github.com/aubricot/computer_vision_with_eol_im
 **Model used for final tags**   
 MobileNet SSD v2 attempt 13   
 
-**Only do [Steps 1-4](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Image-Type#step-1-pre-process-training-data-in-google-drive) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 5](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Image-Type#step-5-generate-square-cropping-coordinates-around-bats-in-eol-images).**   
+**Only do [Steps 1-4](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Image-Type#step-1-pre-process-training-data-in-google-drive) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 5](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Image-Type#step-5-classify-images-as-photographic-or-not-then-classify-into-image-types-post-process-results-and-display-outcomes).**   
 
 ---
 #### Step 1) Pre-process training data in Google Drive    
