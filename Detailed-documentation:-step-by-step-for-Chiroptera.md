@@ -1,12 +1,12 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files   
 # Chiroptera and/or Lepidoptera    
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping)   
-31 May 2022
+31 Jul 2022
 
 **Model used for final crops**   
 Faster-RCNN
 
-**Only do [Steps 1-2](Step-1\)-Pre-process-train-and-test-datasets) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 3](Step-3\)-Generate-square-cropping-coordinates-around-bats-in-EOL-images).**   
+**Only do [Steps 1-2](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Chiroptera#step-1-pre-process-train-and-test-datasets) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 3](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation%3A-step-by-step-for-Chiroptera/_edit#step-3-generate-square-cropping-coordinates-around-bats-in-eol-images).**   
 
 ---
 #### Step 1) Pre-process train and test datasets   
