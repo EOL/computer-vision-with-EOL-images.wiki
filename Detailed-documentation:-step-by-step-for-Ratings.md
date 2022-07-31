@@ -6,7 +6,7 @@ For additional information, see [github.com/aubricot/computer_vision_with_eol_im
 **Model used for final tags**   
 MobileNet SSD v2 attempt 18
 
-**Only do [Steps 1-3](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Chiroptera#step-1-pre-process-train-and-test-datasets) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 4](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Chiroptera#step-3-generate-square-cropping-coordinates-around-bats-in-eol-images).**   
+**Only do [Steps 1-3](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Ratings#step-1-pre-process-training-data-in-google-drive) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 4](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Ratings#step-4-classify-images-post-process-results-and-display-outcomes).**   
 
 ---
 #### Step 1) Pre-process training data in Google Drive 
