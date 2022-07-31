@@ -1,12 +1,12 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files   
 # Multitaxa   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping)   
-31 May 2022
+31 Jul 2022
 
 **Model used for final crops**   
 Faster-RCNN Inception v2
 
-**Only do [Steps 1-2](Step-1\)-Pre-process-train-and-test-datasets) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 3](Step-3\)-Generate-square-cropping-coordinates-around-animals-in-EOL-images).**   
+**Only do [Steps 1-2](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Multitaxa#step-1-pre-process-train-and-test-datasets) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 3](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Multitaxa#step-3-generate-square-cropping-coordinates-around-animals-in-eol-images).**   
 
 ---
 #### Step 1) Pre-process train and test datasets   
