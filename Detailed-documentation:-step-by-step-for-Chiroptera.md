@@ -6,7 +6,7 @@ For additional information, see [github.com/aubricot/computer_vision_with_eol_im
 **Model used for final crops**   
 Faster-RCNN
 
-**Only do [Steps 1-2](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Chiroptera#step-1-pre-process-train-and-test-datasets) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 3](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation%3A-step-by-step-for-Chiroptera/_edit#step-3-generate-square-cropping-coordinates-around-bats-in-eol-images).**   
+**Only do [Steps 1-2](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Chiroptera#step-1-pre-process-train-and-test-datasets) if training new object detector. To run images through pre-trained EOL object detector, proceed to [Step 3](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Chiroptera#step-3-generate-square-cropping-coordinates-around-bats-in-eol-images).**   
 
 ---
 #### Step 1) Pre-process train and test datasets   
