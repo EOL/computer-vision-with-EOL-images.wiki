@@ -1,7 +1,8 @@
 ### Classification for image tagging: step-by-step documentation with input and output files
 **Flowers**   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images).    
-20 Jul 2020-Update as of 31 Oct 2021--Flower classification pipelines are no longer being updated. As a result, this script is left in its state from 20 Jul 2020. Functions may become deprecated or lose functionality.--
+20 Jul 2020    
+-Update as of 31 Oct 2021--Flower classification pipelines are no longer being updated. As a result, this script is left in its state from 20 Jul 2020. Functions may become deprecated or lose functionality.--
 
 **Model used for final tags**   
 custom-built
