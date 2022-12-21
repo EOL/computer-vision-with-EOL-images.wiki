@@ -27,4 +27,4 @@ Looking for more detail on our image processing pipelines? See step-by-step inst
 <a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/images/5818673.jpg" align="middle" width="400" ></a></p>   
 
 <p align="center">  
-<sub><sup> Image is hosted on Encyclopedia of Life (<a href="http://www.biolib.cz/IMG/GAL/71968.jpg">http://www.biolib.cz/IMG/GAL/71968.jpg</a>, licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"></a>CC BY-NC-SA 4.0</a>.</sup></sub></p>  
+<sub><sup> <a href="http://www.biolib.cz/IMG/GAL/71968.jpg">Image</a> is hosted by Encyclopedia of Life and licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode"></a>CC BY-NC-SA 4.0</a>.</sup></sub></p>  
