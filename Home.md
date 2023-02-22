@@ -22,6 +22,9 @@ Looking for more detail on our image processing pipelines? See step-by-step inst
 
 * [Image quality rating (bad or good)](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Detailed-documentation:-step-by-step-for-Ratings)
 
+### Utility notebooks
+* [Guide to utility notebooks](https://github.com/aubricot/computer_vision_with_eol_images/wiki/Guide-to-utility-notebooks)
+
 
 <p align="center">
 <a href="url"><img src="https://github.com/aubricot/computer_vision_with_eol_images/blob/master/object_detection_for_image_cropping/images/5818673.jpg" align="middle" width="400" ></a></p>   
