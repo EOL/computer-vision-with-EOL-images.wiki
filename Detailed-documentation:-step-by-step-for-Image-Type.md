@@ -37,13 +37,13 @@ Training data
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-illus   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-null  
 #### Detailed steps
-*Download train and test images for each class*
+*Download train and test images for each class*   
 Download images from EOL, Wikimedia Commons, and Flickr BHL image bundles to Google Drive to respected image folders for image type classes. Then, go to Google Drive and visually inspect images in each folder to determine and apply exclusion criteria for consistent classes with representative images. Next, build a null image class from previously generated EOL botanical and zoological image bundles. 
 
-*Manually apply exclusion criteria in Google Drive*
+*Manually apply exclusion criteria in Google Drive*   
 Then, go to Google Drive and manually curate image classes by applying consistent exclusion criteria. 
 
-*Standardize training dataset class sizes*
+*Standardize training dataset class sizes*   
 Next, standardize the number of images per class. Only 600 images of phylogenies were found and all other classes had >2,000 images. Phylogeny image dataset size is increased using image augmentation. This increases training dataset size. After expanding phylogeny images, excess images from training class folders with >3,000 images are deleted so that training dataset sizes are even between classes.
 
 ---
