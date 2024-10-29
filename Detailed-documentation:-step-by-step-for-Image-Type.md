@@ -1,7 +1,7 @@
 ### Classification for image tagging: step-by-step documentation with input and output files
 **Image Type**   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images](https://github.com/aubricot/computer_vision_with_eol_images).  
-31 July 2022
+29 Oct 2024
 
 **Model used for final tags**   
 MobileNet SSD v2 attempt 13   
