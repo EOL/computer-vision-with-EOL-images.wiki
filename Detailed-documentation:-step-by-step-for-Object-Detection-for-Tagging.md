@@ -1,10 +1,10 @@
 ### Object detection for image tagging: step-by-step documentation with input and output files   
 # All tags use the same pipeline with modified filenames, bundles, and post-processing steps. See example below for flower and fruit tagging   
 For additional information, see [github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_tagging](https://github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_tagging)   
-8 June 2023
+6 January 2025
 
 **Model used for final crops**   
-YOLO v3 (pre-trained)
+YOLO v3 (pre-trained on Google Open Images)
 
 ---
 **To run images through pre-trained EOL object detector, follow steps below**   
