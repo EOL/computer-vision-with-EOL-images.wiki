@@ -1,7 +1,7 @@
 ### Object detection for image cropping: step-by-step documentation with input and output files   
 # Chiroptera and/or Lepidoptera    
-For additional information, see [github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping)   
-31 Jul 2022
+For additional information, see [github.com/aubricot/computer_vision_with_eol_images/object_detection_for_image_cropping](https://github.com/aubricot/computer_vision_with_eol_images/tree/master/object_detection_for_image_cropping)   
+1 September 2025
 
 **Model used for final crops**   
 Faster-RCNN
